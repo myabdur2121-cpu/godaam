@@ -17,3 +17,9 @@
 !lm-studio/**
 !voicestudio/
 !voicestudio/**
+!craft-anything/
+!craft-anything/**
+!runpod-mcp/
+!runpod-mcp/**
+!3d-pipeline/
+!3d-pipeline/**

@@ -25,4 +25,4 @@ craft-anything-cli mcp        # MCP সার্ভার (৩১ টুল)
 - "এই সাইটের মতো বানাও" — তখন Claude Code জুড়তে হবে
 - ফাঁদ: early alpha; ওয়েব লাইভ-স্টাডিতে Chromium; নিজের/অনুমতির সফটওয়্যারে ব্যবহার
 
-বিস্তারিত বেঞ্চমার্ক: brain `project/workflow/tools-2/craft-anything/` · ক্যাটালগ #39
+বিস্তারিত বেঞ্চমার্ক: brain `project/workflow/tools/helper-tools/craft-anything/` · ক্যাটালগ #39

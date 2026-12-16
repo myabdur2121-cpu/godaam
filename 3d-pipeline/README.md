@@ -46,11 +46,11 @@ curl -sL https://github.com/wrong-nebula/bonedry/releases/download/v0.2.0/bonedr
 নিজস্ব .bd ভাষা: `biped_rig(...) | animate(...) | walk_cycle(...) | lint(...)` — GLB-তে আসল অ্যানিমেশন-চ্যানেল+skin যায়; Jolteon ওই GLB সরাসরি রেন্ডার করে (প্রমাণিত)।
 
 ### (ঐচ্ছিক ⑤) ক্যারেক্টার-ভারী কাজে Blender-দরজা — blendrelay-mcp (104★, MIT)
-Blender 4.5+ লাগে; ২৪ MCP-টুল (checkpoint/restore, viewport-চোখ)। হেডলেস রেসিপি: brain `tools-2/blendrelay-mcp/`। বিকল্প: mcp-for-blender (পরিণত-সরল)।
+Blender 4.5+ লাগে; ২৪ MCP-টুল (checkpoint/restore, viewport-চোখ)। হেডলেস রেসিপি: brain `tools/helper-tools/blendrelay-mcp/`। বিকল্প: mcp-for-blender (পরিণত-সরল)।
 
 ## প্রমাণ (workspace)
 `3dstack-jolteon-mug.png` (path-traced মগ) · `3dstack-hullyeah-clean.png` (৪-ভিউ+hull+UV) · `3dstack-bonedry-walk.png` (হাঁটা-শিট) · `blendrelay-viewport.png`
 
 ## নোট
 - উৎস-পেজ: nibacode.github.io/slash/undo ("3D without Blender" রিল) — ৬ দাবির ৬টাই আমাদের টেস্টে টিকেছে।
-- ঝুঁকি: wrong-nebula ত্রয়ী খুব নবীন (2026-12-03/04 জন্ম); Sculta-র স্টার-বৃদ্ধি সন্দেহ-নোট বহাল। টুল-প্রতি গভীর নোট: brain `project/workflow/tools-2/{sculta,hullyeah,jolteon,bonedry,blendrelay-mcp}/`
+- ঝুঁকি: wrong-nebula ত্রয়ী খুব নবীন (2026-12-03/04 জন্ম); Sculta-র স্টার-বৃদ্ধি সন্দেহ-নোট বহাল। টুল-প্রতি গভীর নোট: brain `project/workflow/tools/helper-tools/{sculta,hullyeah,jolteon,bonedry,blendrelay-mcp}/`
